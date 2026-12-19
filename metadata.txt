@@ -2,20 +2,25 @@
 name=QGIS-RRIM
 qgisMinimumVersion=3.28
 qgisMaximumVersion=3.99
-description=Generate RRIM terrain layers and compose RRIM RGB outputs in QGIS
-about=Implements the Red Relief Image Map (RRIM) method proposed by Chiba, Kaneta & Suzuki (2008) for high-detail terrain visualization and geomorphological interpretation. The plugin provides a RRIM Generator for slope and differential openness layers, plus a separate RRIM RGB Composer for RGB composition workflows, optimized for high-resolution DEMs, particularly LiDAR-derived datasets. Differential openness is computed internally, so the RRIM Generator does not require the RVT plugin.
-version=1.1.0
+description=[DEPRECATED] Moved to MorphoDEM — generate RRIM terrain layers and 50+ morphology tools in QGIS
+about=DEPRECATED: QGIS-RRIM has been superseded by MorphoDEM (https://github.com/jordan-zav/MorphoDEM). Please install MorphoDEM for active updates, classic RRIM generation/RGB composition (now with NoData-safe slope masks), and 53 pure-NumPy terrain and micro-relief methods with zero extra dependencies.
+
+    Previously implemented the Red Relief Image Map (RRIM) method proposed by Chiba, Kaneta & Suzuki (2008) for high-detail terrain visualization and geomorphological interpretation.
+version=1.1.1
 author=Jordan Zavaleta
 email=jordanzav@gisgeo.dev
 repository=https://github.com/jordan-zav/QGIS-RRIM
 tracker=https://github.com/jordan-zav/QGIS-RRIM/issues
-homepage=https://github.com/jordan-zav/QGIS-RRIM
+homepage=https://github.com/jordan-zav/MorphoDEM
 experimental=False
-deprecated=False
+deprecated=True
 hasProcessingProvider=yes
 icon=icon.png
 category=Raster
-tags=RRIM,geomorphometry,terrain_analysis,DEM,LiDAR,geomorphology
+tags=deprecated,MorphoDEM,RRIM,geomorphometry,terrain_analysis,DEM,LiDAR,geomorphology
 license=GPL-3.0-or-later
 
-changelog=Version 1.1.0 uses the numbering requested for this delivery. Includes internal openness without RVT, rectangular grid preservation, RGB internal NoData masks, source/output collision protection, cancellation-safe per-file writes, GDAL write-error checks, provider reload and output-style fixes. Validated with a public 1m LiDAR DTM in QGIS 3.44.12. Existing historical GitHub tags are retained.
+changelog=1.1.1
+    - Deprecated in favor of MorphoDEM (https://github.com/jordan-zav/MorphoDEM). Classic RRIM generation and RGB composition are now integrated inside MorphoDEM with NoData-safe slope masks and 53 terrain methods. Existing tools remain available here for compatibility.
+    1.1.0
+    - Internal openness without RVT, rectangular grid preservation, RGB internal NoData masks, source/output collision protection, cancellation-safe per-file writes, GDAL write-error checks, provider reload and output-style fixes. Validated with a public 1m LiDAR DTM in QGIS 3.44.12.

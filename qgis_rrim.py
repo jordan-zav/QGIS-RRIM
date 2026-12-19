@@ -13,8 +13,14 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-from qgis.core import QgsApplication
+from qgis.core import Qgis, QgsApplication, QgsMessageLog
 from .rrim_provider import RRIMProvider
+
+MORPHODEM_URL = "https://github.com/jordan-zav/MorphoDEM"
+DEPRECATION_MSG = (
+    f"QGIS-RRIM is deprecated and has moved to MorphoDEM ({MORPHODEM_URL}). "
+    "Classic RRIM is now included inside MorphoDEM."
+)
 
 
 class QGISRRIM:
@@ -35,6 +41,11 @@ class QGISRRIM:
 
     def initGui(self):
         self.initProcessing()
+        QgsMessageLog.logMessage(DEPRECATION_MSG, "QGIS-RRIM", Qgis.Warning)
+        if self.iface is not None and hasattr(self.iface, "messageBar"):
+            bar = self.iface.messageBar()
+            if bar is not None:
+                bar.pushMessage("QGIS-RRIM deprecated", DEPRECATION_MSG, level=Qgis.Warning, duration=8)
 
     def unload(self):
         if self.provider is not None:
