@@ -7,6 +7,8 @@
 Calcula pendiente y apertura diferencial a partir de un DEM proyectado y
 compón un GeoTIFF RGB georreferenciado con límites de visualización explícitos.
 
+> **Proyecto deprecado:** QGIS-RRIM ya no recibe desarrollo activo y ha sido reemplazado por [MorphoDEM](https://github.com/jordan-zav/MorphoDEM). MorphoDEM integra el generador y compositor RGB de RRIM clásico junto con un hub completo de geomorfometría y visualización de micro-relieve en QGIS.
+
 > RRIM resalta morfología; no clasifica automáticamente geoformas ni
 > estructuras geológicas. Resolución, unidades verticales, radio y bordes
 > condicionan la interpretación.

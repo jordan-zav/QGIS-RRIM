@@ -17,6 +17,9 @@ display ranges and export a georeferenced RRIM RGB GeoTIFF.
 
 </div>
 
+> [!WARNING]
+> **Deprecated project:** `QGIS-RRIM` is no longer actively developed and has been superseded by [**MorphoDEM**](https://github.com/jordan-zav/MorphoDEM). MorphoDEM integrates classic RRIM generation/RGB composition alongside a complete geomorphometry and micro-relief visualization workbench in QGIS.
+
 > [!IMPORTANT]
 > QGIS-RRIM is a terrain-visualization tool. RRIM enhances morphology but does
 > not classify landforms or geological structures. Pixel size, vertical units,
